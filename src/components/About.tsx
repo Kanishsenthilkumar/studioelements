@@ -154,7 +154,7 @@ const About: React.FC = () => {
               {
                 name: 'Priya Sharma',
                 role: 'Lead Interior Designer',
-                image: 'https://images.pexels.com/photos/3783725/pexels-photo-3783725.jpeg?auto=compress&cs=tinysrgb&w=400',
+                image: 'https://static.vecteezy.com/system/resources/previews/004/899/833/large_2x/beautiful-girl-with-blue-hair-avatar-of-woman-for-social-network-vector.jpg',
                 description: 'Master\'s in Interior Design from NIFT, specialist in luxury residential interiors'
               },
               {
